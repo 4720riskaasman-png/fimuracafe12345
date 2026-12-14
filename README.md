@@ -1,2 +1,3 @@
-# fimuracafe12345
-Sistem Informasi Reservasi dan Pemesanan Berbasis Web
+# Fimura Cafe - Supabase + Vercel
+Extract and replace repository files at root. Keep existing Vercel project and DATABASE_URL (transaction pooler, port 6543, URL-encoded password). Do not re-import the SQL if already imported. Set OWNER_EMAIL and OWNER_PASSWORD (unique, at least 12 characters) in Vercel, then redeploy. Owner is created if email does not exist; changing the environment password does not reset an existing account. Add other users through the owner dashboard.
+PHP runtime must provide pdo_pgsql. Existing community runtime retained; availability not verified. PHP syntax checked only; live database and Vercel not tested. Existing SQL contains no reviews or users; demo records are not automatically seeded. Sessions and uploads use PostgreSQL tables with RLS. Do not use real customer data before security review.
